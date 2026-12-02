@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Escape Room - La Stanza del Mastro Artigiano</title>
+    <style>
+	    h1
+    	{
+            color: green;
+            font-weight: bold;
+            font-style: normal;
+			text-align: center;
+        }
+		h2
+	    {
+            color: purple;
+            font-weight: bold;
+            font-style: normal;
+			text-align: center;
+        }
+         p {
+            font-style: italic;
+        }
+		body {
+            background-color: lightgrey;
+            font-family: sans-serif;
+        }
+        .puzzle {
+            background-color: white;
+            border: 2px solid gray;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+	    }
+		#codice {
+			width: 6ch;
+			padding: 8px;
+			border: 2px solid purple;
+			border-radius: 4px;
+			font-size: 16px;
+			text-align: center;
+		}
+	    #verifica {
+			background-color: purple;
+			color: white;
+			padding: 10px 16px;
+			border: none;
+			border-radius: 6px;
+			font-size: 16px;
+			font-weight: bold;
+			cursor: pointer;
+		}
+	     #successivo {
+			background-color: green;
+			color: white;
+			padding: 12px 20px;
+			border: 2px solid darkgreen;
+			border-radius: 6px;
+			font-size: 16px;
+			font-weight: bold;
+			opacity: 0.5;
+			cursor: not-allowed;
+			margin-top: 10px;
+		}
+	     #successivo {
+			background-color: green;
+			color: white;
+			padding: 10px 18px;
+			border: 2px solid darkgreen;
+			border-radius: 6px;
+			font-size: 16px;
+			font-weight: bold;
+			opacity: 0.5;
+			cursor: not-allowed;
+		}
+	</style>
+</head>
+<body>
+
+    <h1>La Stanza del Mastro Artigiano</h1>
+
+    <p>Risolvi l'enigma nascosto tra le ombre e trova il codice per salvarti prima che sia troppo tardi!</p>
+	<p>Ti trovi bloccato in una stanza senza uscite. Al centro c'è una Cofana Bloccata e una Crafting Table. Davanti a te ci sono 4 piedistalli, ognuno contenente un oggetto specifico. Sopra la porta blindata c'è una targa con un messaggio inciso:</p>
+	<p>"Per sbloccare il tesoro, devi inserire nella cassa l'oggetto che NON appartiene alla natura della terra, ma che è nato dalla mano dell'uomo o dalla magia, seguendo il percorso della verità."</p>
+
+    <div class="puzzle">
+        
+        <h2> Gli Indizi sui Piedistalli
+</h2>
+
+        <p>Vicino a ogni oggetto trovi un blocco di pietra con una frase incisa. Attenzione: solo due frasi dicono la verità, le altre due mentono.
+1: Piedistallo del Diamante: "L'oggetto corretto da inserire nella cassa è il Lingotto di Ferro."
+2: Piedistallo del Blocco di Mattoni: "Il Diamante dice il falso."
+3: Piedistallo del Tronco di Quercia: "Il Blocco di Mattoni dice il vero."
+4. Piedistallo del Lingotto di Ferro: "L'oggetto corretto sono io!"
+.
+.</p>
+        <p> Domanda chi è che mente e chi è che dice la verità? </p>
+
+    </div>
+
+    <p>Inserisci la sequenza da chi ha ragione e chi ha torto:</p>
+
+    <input type="text" id="codice">
+
+    <button type="button" id="verifica">Inserisci risposta</button>
+
+    <p id="message">risposta: 2314</p>
+
+    <button type="button" id="successivo" able>Vai alla pagina successiva</button>
+	
+	<script src="script.js"></script>
+</body>
+</html>
